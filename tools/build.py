@@ -15,10 +15,10 @@ APPS = [
         "tagline": "Tactile toys and tiny games for Apple Watch.",
         "status": None,
         "help": [
-            ("What's free?", "Magnet, Orbs, Pop, Maze and Trace are free to play. One purchase, <em>Unlock all toys</em>, "
-                             "unlocks the rest. Each locked toy can be tried free twice, for a minute at a time."),
-            ("Restoring your purchase", "Open any locked toy and tap <em>Restore purchase</em>, signed in with the Apple "
-                                        "Account you bought it with. Family Sharing is included."),
+            ("What does it cost?", "Watch Toys is a one-off purchase from the App Store. Every toy is included, plus every "
+                                   "toy added later. No ads, no subscription and no in-app purchases."),
+            ("New watch or deleted the app?", "Download it again from the App Store at no charge, signed in with the "
+                                              "Apple Account you bought it with. Family Sharing is included."),
             ("Haptics feel too weak or too strong", "Open Settings on the home screen and choose Haptics (Off, Soft, Normal "
                                                      "or Strong). Each toy also has its own settings behind the gear button."),
         ],
@@ -29,7 +29,7 @@ APPS = [
                                          "are kept only on your watch. Some toys use the watch's motion sensors so they can "
                                          "respond when you tilt or shake your wrist. That data stays on the watch and is "
                                          "not recorded."),
-            ("Purchases", "Purchases are handled by Apple through the App Store. We never see your payment details."),
+            ("Purchases", "Watch Toys is bought through the App Store. Apple handles the payment and we never see your details."),
         ],
     },
     {
