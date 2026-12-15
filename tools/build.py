@@ -12,23 +12,27 @@ APPS = [
     {
         "slug": "watch-toys",
         "name": "Watch Toys",
-        "tagline": "Tactile toys and tiny games for Apple Watch.",
+        "tagline": "Tactile toys and little games for iPhone and Apple Watch.",
         "status": None,
+        "store": "https://apps.apple.com/app/id6840041097",
+        "updated": "15 December 2026",
         "help": [
             ("What does it cost?", "Watch Toys is a one-off purchase from the App Store. Every toy is included, plus every "
                                    "toy added later. No ads, no subscription and no in-app purchases."),
-            ("New watch or deleted the app?", "Download it again from the App Store at no charge, signed in with the "
-                                              "Apple Account you bought it with. Family Sharing is included."),
+            ("Is the Apple Watch app included?", "Yes, it's part of the same purchase. If it isn't on your watch, open the Watch app "
+                                                 "on your iPhone, scroll down to Watch Toys and tap Install."),
+            ("New device or deleted the app?", "Download it again from the App Store at no charge, signed in with the "
+                                               "Apple Account you bought it with. Family Sharing is included."),
             ("Haptics feel too weak or too strong", "Open Settings on the home screen and choose Haptics (Off, Soft, Normal "
                                                      "or Strong). Each toy also has its own settings behind the gear button."),
         ],
         "privacy": [
             ("No data collected", "Watch Toys doesn't collect, store or share any personal data. There is no account, "
                                   "no analytics, no advertising and no tracking."),
-            ("What stays on your watch", "Your settings and scores (such as bubbles popped and your best memory sequence) "
-                                         "are kept only on your watch. Some toys use the watch's motion sensors so they can "
-                                         "respond when you tilt or shake your wrist. That data stays on the watch and is "
-                                         "not recorded."),
+            ("What stays on your devices", "Your settings and scores (such as bubbles popped and your best memory sequence) "
+                                           "are kept only on your iPhone and Apple Watch. Some toys use the motion sensors so they can "
+                                           "respond when you tilt or shake your phone or your wrist. That data stays on the device and is "
+                                           "not recorded."),
             ("Purchases", "Watch Toys is bought through the App Store. Apple handles the payment and we never see your details."),
         ],
     },
