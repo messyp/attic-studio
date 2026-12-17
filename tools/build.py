@@ -189,6 +189,7 @@ APPS = [
             ("Advertising (Google AdMob)", "To show ads, Google's AdMob service may collect your device's advertising "
                                            "identifier, your IP address and an approximate location worked out from it, "
                                            "the type of device and software you use, and how you interact with the ads. "
+                                           "It may also send crash and performance information. "
                                            "Google uses this to choose, show and measure ads and to prevent fraud. "
                                            "If you're in the UK or the European Economic Area, the game asks for your "
                                            "consent before ads can be personalised. The advertising identifier "
