@@ -5,7 +5,7 @@ import os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STUDIO = "Beautiful Distraction"
-CONTACT = "paulmessenger@hotmail.com"   # the support address, shown on every app's pages
+CONTACT = "paulmessenger@hotmail.com"   # the support address, unless an app has its own "contact"
 UPDATED = "16 October 2026"
 
 APPS = [
@@ -152,6 +152,65 @@ APPS = [
                          "collect personal information from children."),
         ],
     },
+    {
+        "slug": "bonehead",
+        "name": "Bonehead",
+        "tagline": "A quick card game with magic cards and a crypt full of skeletons.",
+        "status": "Coming soon",
+        "contact": "hello@beautifuldistraction.com",
+        "updated": "17 December 2026",
+        "help": [
+            ("How do I play?", "Play a card the same or higher than the one on the pile. If you can't, you pick up the pile. "
+                               "Get rid of your hand, then your three face-up cards, then the three face down. The last one "
+                               "holding cards is the Bonehead. How to Play in the game's menu walks you through it."),
+            ("What do the magic cards do?", "A 2 is Reset: it goes on anything and starts the pile again. An 8 is Ghost: it goes on "
+                                            "anything, and the card beneath still sets the rule. A 9 is Undercut: the next card "
+                                            "has to be 9 or lower. A 10 is Inferno: it burns the pile and you go again."),
+            ("Those aren't the rules I know", "Everybody learned this game slightly differently. Some opponents change the rules "
+                                              "too, and you're told how before the cards are dealt."),
+            ("Can I play offline?", "Yes. The whole game is on your iPhone or iPad. Only ads and buying Bonehead Plus need a connection."),
+            ("Can I play against friends?", "Not directly: Bonehead is a one-player game. The Daily Deal is the same for everybody "
+                                            "each day, so you can share your result and compare."),
+            ("No sound?", "Bonehead follows the silent mode on your iPhone or iPad. The volume sliders for music and sound effects are in Options."),
+            ("Already bought Bonehead Plus?", "On a new device, open Options, then Game, then Bonehead Plus, and tap Restore Purchase, "
+                                              "signed in with the same Apple Account."),
+            ("Daily reminder", "Turn it on or off, or change the time, in Options under Game. If it won't turn on, allow "
+                               "notifications for Bonehead in your device's Settings."),
+            ("Your progress", "Tables won, chips, streaks and settings are saved on your device. Deleting the app deletes them."),
+        ],
+        "privacy": [
+            ("In short", "Bonehead has no account, and we never ask for your name, email or anything else about you. The free "
+                         "version shows ads from Google AdMob. The game also uses Google's Firebase Analytics to count things like which "
+                         "tables people win and lose. Google collects some information to do both, as described below. Bonehead Plus "
+                         "removes the ads."),
+            ("What stays on your device", "Your tables, chips, streaks, Daily Deal results and settings are kept only on your iPhone or iPad. "
+                                          "Daily reminders are set on the device too. If you turn on Tilt the Skulls, the game uses the motion "
+                                          "sensors to tip the heap of skulls; that is never recorded or sent. Deleting the app deletes all of it."),
+            ("Advertising (Google AdMob)", "To show ads, Google's AdMob service may collect your device's advertising "
+                                           "identifier, your IP address and an approximate location worked out from it, "
+                                           "the type of device and software you use, and how you interact with the ads. "
+                                           "Google uses this to choose, show and measure ads and to prevent fraud. "
+                                           "If you're in the UK or the European Economic Area, the game asks for your "
+                                           "consent before ads can be personalised. The advertising identifier "
+                                           "is only shared if you allow tracking when Apple's prompt asks. Ads are limited "
+                                           "to content suitable for all ages. How Google uses this information is explained at "
+                                           '<a href="https://policies.google.com/technologies/partner-sites">How Google uses '
+                                           "information from sites or apps that use its services</a>."),
+            ("Analytics (Google Firebase)", "When a game starts or ends, or an ad finishes, the app sends a short note about that game: for example which table it was, "
+                                            "how many were playing, whether you won and how long it took. We use it to see which tables are too "
+                                            "hard or too easy. Google's service also records basic facts such as when the app is "
+                                            "opened or updated, any purchase, the type of device and software, and an approximate location. It "
+                                            "ties these to a random identifier for your copy of the app, not to your name. If you allow tracking "
+                                            "when Apple's prompt asks, it can also use your advertising identifier. This works the same way with Bonehead Plus."),
+            ("Your choices", "If you're in the UK or the European Economic Area, you can change your ad consent at any time in the game: open Options, "
+                             "then Game, then Ads &amp; Privacy. You can stop tracking for every app in your device's Settings, "
+                             "under Privacy &amp; Security, then Tracking. Buying Bonehead Plus removes all ads."),
+            ("Purchases", "Bonehead Plus is bought through the App Store. Apple handles the payment and we never see your "
+                          "details. The game only learns from Apple whether Bonehead Plus is unlocked."),
+            ("Sharing a result", "When you share a Daily Deal result, your device's own share menu opens and you choose where it goes. We don't see it."),
+            ("Children", "Bonehead isn't made specifically for children. We don't knowingly collect personal information from children."),
+        ],
+    },
 ]
 
 
@@ -215,8 +274,9 @@ def write(path, text):
         f.write(text)
 
 
-mail = f'<a href="mailto:{CONTACT}">{CONTACT}</a>'
 for app in APPS:
+    contact = app.get("contact", CONTACT)
+    mail = f'<a href="mailto:{contact}">{contact}</a>'
     help_html = "".join(f"  <p><strong>{q}:</strong> {a}</p>\n" if not q.endswith("?") else f"  <p><strong>{q}</strong> {a}</p>\n"
                         for q, a in app["help"])
     write(f"{app['slug']}/index.html", page(f"{app['name']} Support", f"Help and contact for {app['name']}.", "../",
